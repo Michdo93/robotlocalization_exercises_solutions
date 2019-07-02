@@ -1,3 +1,3 @@
 # README #
 
-This README contains some solutions for the Robot Localization Course
+This Repository contains some solutions for the Robot Localization Course
